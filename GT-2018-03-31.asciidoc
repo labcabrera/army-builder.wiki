@@ -299,9 +299,43 @@ Carga en turno uno con una unidad de genestealers
 
 No dejar nada vivo
 
-== Lista Tau 1
+== Lista Tau Julio
 
 === Composición
+
+* Cadre fireblade
+* Shadowsun
+* Etereo
+* 3x Kroots
+* 3x Fire warriors
+* 2x Firesight marksman
+* Stealth battlesuits con burst cannon (no se infiltran pero tienen un -1 para impactarles)
+* 3x Pathfinders
+* Sniper drones
+* 2x XV88 Broadside battlesuits
+
+=== Modo de juego
+
+Es una brigada de modo que va con 12CPs
+
+La mitad del ejército son los XV88. Es una unidad de 3 minis T5 W6 2+ que disparan:
+
+|===
+|Missile pod    | 36" | Heavy 4 | 7 | -1 | D3 |
+|Seeker missile | 72" | Heavy 1 | 8 | -2 | D6 | Impacta a 6. Solo se una una vez por partida.
+|Missile system | 30" | Heavy 4 | 5 |  0 | 1  | No requiere LoS 
+|===  
+
+Otras armas principales que lleva son:
+
+|===
+|Fusion blaster   | 18" | Assault 1 | 8 |-4 | D6
+|Burst cannon     | 18" | Assault 4 | 5 | 0 | 1
+|Pulse carabine   | 18" | Assault 2 | 5 | 0 | 1
+|===
+
+Lleva 6 sniper drones que pueden hacerme daño a los bufadores. Tiene rango 48" y es rapid fire haciendo
+mortales a 6+.
 
 == Lista Tau 2
 

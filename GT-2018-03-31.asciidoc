@@ -111,6 +111,18 @@ Revisar los codex porque no los conozco en detalle y no se que estratagemas va a
 Los scions salvan a 4+, por lo que són más duros de cara a saturarles con shuriken. También
 aparecen por despliegue rápido.
 
+==== Ordenes de la guardia Imperial
+
+|===
+| Repetir los 1 para impactar
+| Convertir lasguns a rapid fire 2
+| Repetir los 1 para herir
+| Avanza y disparar
+| Retirarse y disparar
+| Mover en la fase de disparo
+| Luchar combate cuerpo a cuerpo
+|===
+
 // ------------------------------------------------------------------------------------------------
 
 == Lista Imperial: Guardia Imperial
@@ -119,7 +131,7 @@ aparecen por despliegue rápido.
 
 * Comandante
 * Tempestor Prime
-* 3x 10 Scions con 4 plasma
+* 3x 10 <<scions,Scions>> con 4 plasma
 * 3x 10 Veteranos con 3 plasma y una con fusion
 * Vindicare
 * Vendetta con doble twin lasscannon + lasscannon
@@ -145,8 +157,6 @@ usado la accion de alma sobre los reapers no podemos repetirla).
 
 Una unidad de 20 guardianes hace unas 16 bajas en unidades con salvacion 6+, de modo que lo óptimo
 será dividir el fuego (teniendo en cuenta además los 2 cañones shurikens que van en plataforma).
-
-=== Reminder
 
 Las valkyrias van con lascannon impactando de base a 4+, misiles y tienen capacidad de Transporte
 de 12 unidades.

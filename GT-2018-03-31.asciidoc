@@ -33,7 +33,7 @@ Con lo que podemos acabar con un Repulsor por turno con los reapers mientras el 
 intentan estar fuera de rango de estos monstruos.
 
 El problema será impedir que los asesinos traben en combate a los reapers. En el momento en el que
-los asesinos se acerquen podran ser freidos a smites con aquellos poderes psiquicos que no sean muy
+los asesinos se acerquen podran ser fritos a smites con aquellos poderes psiquicos que no sean muy
 necesarios para el funcionamiento de la partida.
 
 La unidad de motos no pueden trabar en combate a los repulsors dado que tienen la keyword FLY y

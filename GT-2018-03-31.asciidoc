@@ -88,6 +88,26 @@ Revisar los codex porque no los conozco en detalle y no se que estratagemas va a
 * Whirlwind
 * 3 dreads con lanzamisiles y doble cañon laser
 
+
+== Lista Imperial: Ultramarines sin Bob
+
+=== Composición principal
+
+* Teniente, Librero, Apotecario, Anciano
+* 2x 5 intercesors con lanzagranadas
+* 5 exploradores con un bolter pesado
+* 3 interceptors con exterminador de plasma
+* 3 motos con fusion
+* 5 hellblasters con incinerador de plasma
+* Cañon tormenta
+* Land raider excelsior con doble twin laser cannon
+* 3 agressors con puño combate
+* 4 veteranos con fusion
+
+=== Modo de juego
+
+Freirle a tiros
+
 // ------------------------------------------------------------------------------------------------
 
 == Lista Chaos: Mortarion y Great Unclean One
@@ -110,6 +130,25 @@ Freir a tiros a mortarion.
 === Reminder
 
 Revisar codex demon
+
+// ------------------------------------------------------------------------------------------------
+
+== Lista Chaos: Mortarion con termis
+
+===
+
+* Mortarion
+* Principe volador
+* 9 termis con plasma
+* Comandante renegado
+* Poxbringer
+* Spoilpox scrivener
+* 2x 3 nurgletes
+* 2x 27 plaguebearers
+
+=== Modo de juego
+
+Muerto morti muerta la plaga.
 
 // ------------------------------------------------------------------------------------------------
 

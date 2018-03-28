@@ -58,6 +58,9 @@ sacándola del serpent a costa de CPs).
 Esta lista juega con 4 CP nada más y no puede utilizar ninguna reliquia (detachment mixto y en el otro
 Bob que no puede equipar nada).
 
+Tampoco lleva ningún psíquico de modo que no hay que temer ningún dispel (aunque lo suyo es estar talons
+lejos de sus unidades como sea posible).
+
 === Reminder
 
 * Revisar que estratagemas tienen disponibles los marines
@@ -180,7 +183,14 @@ de 12 unidades.
 
 === Modo de juego
 
-Freirle a tiros
+Freirle a tiros. Básicamente es: elegir unidad enemiga con mayor poder destructivo, disparar hasta
+matarla. Elegir la siguiente unidad con mayor poder destructivo. Disparar. Y asi sucesivamente
+hasta que no queden miniaturas.
+
+El cañon sólo puede disparar si hay algún tecnomarine cerca (este es un caracter independiente que
+tiene 2 heridas R4 2+ y puede ser snipeado).
+
+Su perfil de disparo es: Heavy 4D3 5 -1 1 y puede disparar sin LoS. 
 
 // ------------------------------------------------------------------------------------------------
 
@@ -222,7 +232,8 @@ Revisar codex demon
 
 === Modo de juego
 
-Muerto morti muerta la plaga.
+Muerto morti muerta la plaga. Los termis vuelan con la setup que llevo y a saturación los portadores
+de la plaga deberían ir desaparececiendo con los tempest launchers.
 
 == Lista Chaos: Mortarion mecanizada
 
@@ -231,6 +242,10 @@ Muerto morti muerta la plaga.
 * Mortarion
 * Cosas duras
 
+=== Modo de juego
+
+Jugar muy sucio si es primera o segunda ronda o conceder si es en la última si los dos vamos ganando
+2-0.
 
 // ------------------------------------------------------------------------------------------------
 

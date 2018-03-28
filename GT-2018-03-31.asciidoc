@@ -161,6 +161,8 @@ será dividir el fuego (teniendo en cuenta además los 2 cañones shurikens que 
 Las valkyrias van con lascannon impactando de base a 4+, misiles y tienen capacidad de Transporte
 de 12 unidades.
 
+Snipear al oficial de la tropa (el que mete mortales por turno)
+
 // ------------------------------------------------------------------------------------------------
 
 == Lista Imperial: Salamandras

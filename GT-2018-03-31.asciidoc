@@ -12,7 +12,9 @@
 * 3x Repulsors
 * Bob
 * 3x Eversors
-* Mas asesinos por confirmar
+* 2x Callidus
+* Tecnomarine
+* 3 servidores
 
 === Modo de juego
 
@@ -48,7 +50,7 @@ pueden destrabarse y disparar.
 === Composición principal
 
 * Comandante
-* 3x Tempestor Prime
+* 3x anchor:tempestor-prime[Tempestor Prime]
 * 3x Infanteria con mortero
 * 3x 5 Scion (una con fusión y 2 con plasma)
 * 3x Tempestus Scion (una con fusion y 2 con plasma)
@@ -71,6 +73,29 @@ Tengo que revisar mejor el funcionamiento de las motos de los custodes.
 === Reminder
 
 Revisar los codex porque no los conozco en detalle y no se que estratagemas va a utilizar.
+
+// ------------------------------------------------------------------------------------------------
+
+== Lista Imperial: Guardia Imperial
+
+=== Composición principal
+
+* Comandante
+* Tempestor Prime
+* 3x 10 Scions con 4 plasma
+* 3x 10 Veteranos con 3 plasma y una con fusion
+* Vindicare
+* Vendetta con doble twin lasscannon + lasscannon
+* Vulture con twin punishing gatling heavy bolter
+* Lord commissar
+* Oficial de la flota
+* 2x 7 ratlings
+* 2x Valkyries con lasscannon hellstrike missile
+
+=== Reminder
+
+Las valkyrias van con lascannon impactando de base a 4+, misiles y tienen capacidad de Transporte
+de 12 unidades.
 
 
 // ------------------------------------------------------------------------------------------------
@@ -150,6 +175,14 @@ Revisar codex demon
 
 Muerto morti muerta la plaga.
 
+== Lista Chaos: Mortarion mecanizada
+
+=== Composicion
+
+* Mortarion
+* Cosas duras
+
+
 // ------------------------------------------------------------------------------------------------
 
 == Lista Tyranid
@@ -183,13 +216,30 @@ utilizando las unidades por DR (motos o guardianes).
 
 Carga en turno uno con una unidad de genestealers
 
+== Lista Tau Nacho
+
+=== Composición principal
+
+* Cadre
+* 2x Coldstar (3 fusion blaster)
+* 3x Fire warriors Shas'ui con marker drones
+* 2x Riptide con heavy burst cannon / 2 smart missiles
+* 2x 3 Stealth batlesuites con fusion blaster / 2 burst cannon
+* 1 Ghostskeel
+* 3x 5 shield drones
+* 3x 7 Pathfinders
+
+=== Modo de juego
+
+No dejar nada vivo
+
 == Lista Tau 1
 
-=== Composicion principal
+=== Composición principal
 
 == Lista Tau 2
 
-=== Composicion principal
+=== Composición principal
 
 == Lista Aeldari: Craftworld Ynnari
 
@@ -263,3 +313,11 @@ eficiente las unidades de infantería.
 
 El autarch con warp generator lleva la marca de sniper y utiliza un reaper launcher. Esta unidad es
 particularmente molesta. Es personaje con 5W 3+/4++ 
+
+
+== Listado de unidades
+
+[[tempestor-prime]]
+=== Tempestor Prime
+\~50 puntos. Despliegue rapido. Mejoras para poder lanzar varias ordenes por turno.
+R3 W4 4+   

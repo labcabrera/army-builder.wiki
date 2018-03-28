@@ -50,7 +50,7 @@ pueden destrabarse y disparar.
 === Composición principal
 
 * Comandante
-* 3x anchor:tempestor-prime[Tempestor Prime]
+* 3x <<tempestor-prime,Tempestor Prime>>
 * 3x Infanteria con mortero
 * 3x 5 Scion (una con fusión y 2 con plasma)
 * 3x Tempestus Scion (una con fusion y 2 con plasma)

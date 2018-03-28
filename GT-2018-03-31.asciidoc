@@ -50,6 +50,11 @@ avengers. Esto es lo que dispara la composición que lleva:
 |1 Twin lasscannon                 | 48" | Heavy 2    | 9 | -3 | D6
 |===
 
+Aunque lleva mucha saturación tiene poca penetración de blindaje de modo que los reapers en
+cobertura salvarán a 2+ contra el fragstorm y a 3+ contra los gatling (estaría bien meterle
+el protect con el +1 a la salvación a la unidad de 10 para no tener que estar metiéndola y
+sacándola del serpent a costa de CPs).
+
 === Reminder
 
 * Revisar que estratagemas tienen disponibles los marines

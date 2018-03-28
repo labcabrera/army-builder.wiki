@@ -7,7 +7,7 @@
 
 == Lista Imperial: Marines Repulsors
 
-=== Composicion principal
+=== Composición
 
 * 3x Repulsors
 * Bob
@@ -37,7 +37,18 @@ los asesinos se acerquen podran ser freidos a smites con aquellos poderes psiqui
 necesarios para el funcionamiento de la partida.
 
 La unidad de motos no pueden trabar en combate a los repulsors dado que tienen la keyword FLY y
-pueden destrabarse y disparar. 
+pueden destrabarse y disparar.
+
+El repulsor mueve 10" de modo que la estrategia será lamearle con nuestro mejor rango de los
+avengers. Esto es lo que dispara la composición que lleva:
+
+|===
+|5 Fragstorm grenade launcher      | 18" | Assault D6 | 4 |  0 | 1
+|1 Heavy Onslaught Gatling cannon  | 30" | Heavy 12   | 5 | -1 | 1
+|1 Onslaught Gatling cannon        | 24" | Heavy 6    | 5 | -1 | 1
+|2 Krakstorm grenade launcher      | 18" | Assault 1  | 6 | -1 | D3
+|1 Twin lasscannon                 | 48" | Heavy 2    | 9 | -3 | D6
+|===
 
 === Reminder
 
@@ -47,7 +58,7 @@ pueden destrabarse y disparar.
 
 == Lista Imperial: Scions con Custodes
 
-=== Composición principal
+=== Composición
 
 * Comandante
 * 3x anchor:tempestor-prime[Tempestor Prime]
@@ -82,7 +93,7 @@ Revisar los codex porque no los conozco en detalle y no se que estratagemas va a
 
 == Lista Imperial: Guardia Imperial
 
-=== Composición principal
+=== Composición
 
 * Comandante
 * Tempestor Prime
@@ -122,7 +133,7 @@ de 12 unidades.
 
 == Lista Imperial: Salamandras
 
-=== Composición principal
+=== Composición
 
 * 2 Capitanes y dos libreros
 * 2x 5 intercesors con lanzagranadas
@@ -136,7 +147,7 @@ de 12 unidades.
 
 == Lista Imperial: Ultramarines sin Bob
 
-=== Composición principal
+=== Composición
 
 * Teniente, Librero, Apotecario, Anciano
 * 2x 5 intercesors con lanzagranadas
@@ -157,7 +168,7 @@ Freirle a tiros
 
 == Lista Chaos: Mortarion y Great Unclean One
 
-=== Composición principal
+=== Composición
 
 * Mortarion
 * Gran inmundicia
@@ -180,7 +191,7 @@ Revisar codex demon
 
 == Lista Chaos: Mortarion con termis
 
-=== Composición principal
+=== Composición
 
 * Mortarion
 * Principe volador
@@ -197,7 +208,7 @@ Muerto morti muerta la plaga.
 
 == Lista Chaos: Mortarion mecanizada
 
-=== Composicion
+=== Composición
 
 * Mortarion
 * Cosas duras
@@ -207,7 +218,7 @@ Muerto morti muerta la plaga.
 
 == Lista Tyranid
 
-=== Composición principal
+=== Composición
 
 * 2x Flyrant con devoradores
 * Swarmlord
@@ -238,7 +249,7 @@ Carga en turno uno con una unidad de genestealers
 
 == Lista Tau Nacho
 
-=== Composición principal
+=== Composición
 
 * Cadre
 * 2x Coldstar (3 fusion blaster)
@@ -255,15 +266,15 @@ No dejar nada vivo
 
 == Lista Tau 1
 
-=== Composición principal
+=== Composición
 
 == Lista Tau 2
 
-=== Composición principal
+=== Composición
 
 == Lista Aeldari: Craftworld Ynnari
 
-=== Composición principal
+=== Composición
 
 * Yncarne
 * Ulthran
@@ -314,7 +325,7 @@ para acabar con el serpent.
 
 == Lista Aeldari: Cratfworld
 
-=== Composición principal
+=== Composición
 
 * Farseer, warlock
 * Autarch

@@ -55,6 +55,8 @@ cobertura salvarán a 2+ contra el fragstorm y a 3+ contra los gatling (estaría
 el protect con el +1 a la salvación a la unidad de 10 para no tener que estar metiéndola y
 sacándola del serpent a costa de CPs).
 
+Esta lista juega con 4 CP nada más.
+
 === Reminder
 
 * Revisar que estratagemas tienen disponibles los marines

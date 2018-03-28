@@ -54,7 +54,7 @@ pueden destrabarse y disparar.
 * 3x Infanteria con mortero
 * 3x 5 Scion (una con fusión y 2 con plasma)
 * 3x Tempestus Scion (una con fusion y 2 con plasma)
-* 10 veteranos con 3 lanzallamas
+* 10 Veteranos con 3 lanzallamas
 * 2x Hellhound con multimelta
 * 2x Sentinel con multilaser
 * 3x Escuadra de 3 morteros
@@ -70,7 +70,9 @@ scions.
 
 Los 12 morteros son 12D6 (\~42) impactos de F4 a 48" que no requieren LoS.
 
-Tengo que revisar mejor el funcionamiento de las motos de los custodes.
+Cada moto son 7 heridas R6 2+/5++ que mueven 14" y no pegan mal. Son personajes de modo que
+es complicado dipararlas cuando avance con la aviación. Salvan las mortales a 6+ en la pase
+psi.
 
 === Reminder
 

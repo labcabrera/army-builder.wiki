@@ -19,7 +19,7 @@
 === Modo de juego
 
 Bueno, este matchup básicamente consiste en no desaparecer bajo la saturación de fuego. La tabla de
-daño de unidades es:
+daño a los repulsors es:
 
 .vs-repulsor (r8 w16 3+)
 |===
@@ -50,7 +50,7 @@ pueden destrabarse y disparar.
 === Composición principal
 
 * Comandante
-* 3x <<tempestor-prime,Tempestor Prime>>
+* 3x anchor:tempestor-prime[Tempestor Prime]
 * 3x Infanteria con mortero
 * 3x 5 Scion (una con fusión y 2 con plasma)
 * 3x Tempestus Scion (una con fusion y 2 con plasma)
@@ -67,6 +67,8 @@ Lidiar con los 500 puntos de capitanes en moto mientras no soy arrasado con los 
 estrellas de mi lista son los 3 tempest launcher que disparan sin vision para neutralizar las
 unidades de infanteria y la unidad de guardianes con despliegue rapido para acabar con los
 scions.
+
+Los 12 morteros son 12D6 (\~42) impactos de F4 a 48" que no requieren LoS.
 
 Tengo que revisar mejor el funcionamiento de las motos de los custodes.
 

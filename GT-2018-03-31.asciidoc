@@ -11,8 +11,8 @@
 
 * 3x Repulsors
 * Bob
-* 3x Eversors
-* 2x Callidus
+* 3x <<eversor,Eversors>>
+* 2x <<callidus,Callidus>>
 * Tecnomarine
 * 3 servidores
 
@@ -55,7 +55,8 @@ cobertura salvarán a 2+ contra el fragstorm y a 3+ contra los gatling (estaría
 el protect con el +1 a la salvación a la unidad de 10 para no tener que estar metiéndola y
 sacándola del serpent a costa de CPs).
 
-Esta lista juega con 4 CP nada más.
+Esta lista juega con 4 CP nada más y no puede utilizar ninguna reliquia (detachment mixto y en el otro
+Bob que no puede equipar nada).
 
 === Reminder
 
@@ -70,8 +71,8 @@ Esta lista juega con 4 CP nada más.
 * Comandante
 * 3x <<tempestor-prime,Tempestor Prime>>
 * 3x Infanteria con mortero
-* 3x 5 Scion (una con fusión y 2 con plasma)
-* 3x Tempestus Scion (una con fusion y 2 con plasma)
+* 3x <<scions,Scions>> (una con fusión y 2 con plasma)
+* 3x Tempestus <<scions,Scions>> (una con fusion y 2 con plasma)
 * 10 Veteranos con 3 lanzallamas
 * 2x Hellhound con multimelta
 * 2x Sentinel con multilaser
@@ -102,6 +103,9 @@ son muy diferentes a un príncipe demonio (aunque no deniegan poderes psíquicos
 === Reminder
 
 Revisar los codex porque no los conozco en detalle y no se que estratagemas va a utilizar.
+
+Los scions salvan a 4+, por lo que són más duros de cara a saturarles con shuriken. También
+aparecen por despliegue rápido.
 
 // ------------------------------------------------------------------------------------------------
 
@@ -364,5 +368,22 @@ particularmente molesta. Es personaje con 5W 3+/4++
 
 [[tempestor-prime]]
 === Tempestor Prime
-\~50 puntos. Despliegue rapido. Mejoras para poder lanzar varias ordenes por turno.
-R3 W4 4+   
+50* puntos. Despliegue rapido. Mejoras para poder lanzar varias ordenes por turno.
+R3 W4 4+
+
+[[eversor]]
+=== Eversor
+Se infiltra y asalta 3D6 de modo que puede trabar unidades peligrosas en c/c.
+
+[[callidus]]
+=== Callidus
+Se infiltra a D6+3"
+Cada vez que el rival utiliza una estratagema con un 4+ deberemos gastar un 1CP adicional para
+poder utilizar la estratagema.
+
+Utiliza un arma que a 9" hace 1D3 mortales.
+
+[[scions]]
+=== Scions
+Apaecen por DR y salvan a 4+, de modo que son algo más duros para saturarles sin FP.
+

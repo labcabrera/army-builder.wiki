@@ -97,7 +97,7 @@ Revisar codex demon
 
 // ------------------------------------------------------------------------------------------------
 
-== Lista Tiranid
+== Lista Tyranid
 
 === Composición principal
 
@@ -122,7 +122,7 @@ La saturación de los tiranos alados también será un problema aunque la parte 
 poca FP de modo que con tener a los reapers en cobertura salvarán a 2+.
 
 Los 3 tempest launcher pueden hacer estragos a los genestealers, mientras neutralizo los balleneros
-utilizando las unidades por DR (motos o 
+utilizando las unidades por DR (motos o guardianes).
 
 === Reminder
 

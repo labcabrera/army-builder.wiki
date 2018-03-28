@@ -84,11 +84,18 @@ estrellas de mi lista son los 3 tempest launcher que disparan sin vision para ne
 unidades de infanteria y la unidad de guardianes con despliegue rapido para acabar con los
 scions.
 
-Los 12 morteros son 12D6 (\~42) impactos de F4 a 48" que no requieren LoS.
+Los 12 morteros son 12D6 (\~42) impactos de F4 a 48" que no requieren LoS pueden acabar con mi
+infanteria (avengers, guardianes y motos), aunque tendrán problemas para acabar eficazmente con
+los reapers que deben estar siempre en cobertura para salvar a 2+ contra una arma que no tiene
+penetración.
+Las motos son una unidad particularmente sensible a los morteros porque salvan a 4+ y no tienen
+el -1 de Alaitoc, de modo que deberá salir por despliegue rápido y utilizar el poder psiquico
+de moverla para poder entrar en rango de asalto.
 
-Cada moto son 7 heridas R6 2+/5++ que mueven 14" y no pegan mal. Son personajes de modo que
-es complicado dipararlas cuando avance con la aviación. Salvan las mortales a 6+ en la pase
-psi.
+Cada moto Custode son 7 heridas R6 2+/5++ que mueven 14" y no pegan mal. Son personajes de modo
+que es complicado dipararlas cuando avance con la aviación. Salvan las mortales a 6+ en la pase
+psi de modo que pueden ser fritas a base de smites si se acercan demasiado. En la práctica no
+son muy diferentes a un príncipe demonio (aunque no deniegan poderes psíquicos afortunadamente).
 
 === Reminder
 

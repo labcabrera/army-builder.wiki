@@ -299,7 +299,7 @@ Carga en turno uno con una unidad de genestealers
 
 No dejar nada vivo
 
-== Lista Tau Julio
+== Lista Tau Julio (Brigada)
 
 === Composición
 
@@ -337,9 +337,11 @@ Otras armas principales que lleva son:
 Lleva 6 sniper drones que pueden hacerme daño a los bufadores. Tiene rango 48" y es rapid fire haciendo
 mortales a 6+.
 
-== Lista Tau 2
+== Lista Tau (TODO)
 
 === Composición
+
+
 
 == Lista Aeldari: Craftworld Ynnari
 

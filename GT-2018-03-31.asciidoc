@@ -178,7 +178,7 @@ de 12 unidades.
 * 3 motos con fusion
 * 5 hellblasters con incinerador de plasma
 * Cañon tormenta
-* Land raider excelsior con doble twin laser cannon
+* Land raider excelsior con cañon grav y 5 lascannon
 * 3 agressors con puño combate
 * 4 veteranos con fusion
 

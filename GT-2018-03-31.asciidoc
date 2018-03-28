@@ -176,6 +176,14 @@ de 12 unidades.
 * Whirlwind
 * 3 dreads con lanzamisiles y doble cañon laser
 
+=== Modo de juego
+
+Intercambiar fuego limpiando a la infanteria con los tempest.
+
+Neutralizar el whirlwind con 2D3 disparos sin LoS de F7 -1 2. En general los intercambios deberían
+ser favorables. Cuidado con el landspeeder con el lanzamisiles de 2D4 F4 y lanzallamas. Puede
+hacerme un estropicio entrando a corto rango. Los dreads deberían caer rapido a saturación de los
+reapers aunque tampoco son una gran amenaza (el lanzamisiles en cobertura no quita FP).
 
 == Lista Imperial: Ultramarines sin Bob
 

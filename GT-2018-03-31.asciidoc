@@ -337,12 +337,6 @@ Otras armas principales que lleva son:
 Lleva 6 sniper drones que pueden hacerme daño a los bufadores. Tiene rango 48" y es rapid fire haciendo
 mortales a 6+.
 
-== Lista Tau (TODO)
-
-=== Composición
-
-
-
 == Lista Aeldari: Craftworld Ynnari
 
 === Composición
@@ -416,6 +410,9 @@ eficiente las unidades de infantería.
 El autarch con warp generator lleva la marca de sniper y utiliza un reaper launcher. Esta unidad es
 particularmente molesta. Es personaje con 5W 3+/4++ 
 
+== Lista por determinar
+
+== Lista por determinar
 
 == Listado de unidades
 

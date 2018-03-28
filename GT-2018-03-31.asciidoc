@@ -321,5 +321,5 @@ particularmente molesta. Es personaje con 5W 3+/4++
 
 [[tempestor-prime]]
 === Tempestor Prime
-\~50 puntos. Despliegue rapido. Mejoras para poder lanzar varias ordenes por turno.
+~50 puntos. Despliegue rapido. Mejoras para poder lanzar varias ordenes por turno.
 R3 W4 4+   

@@ -55,11 +55,12 @@ cobertura salvarán a 2+ contra el fragstorm y a 3+ contra los gatling (estaría
 el protect con el +1 a la salvación a la unidad de 10 para no tener que estar metiéndola y
 sacándola del serpent a costa de CPs).
 
-Esta lista juega con 4 CP nada más y no puede utilizar ninguna reliquia (detachment mixto y en el otro
-Bob que no puede equipar nada).
+Esta lista juega con 4 CP nada más.
 
 Tampoco lleva ningún psíquico de modo que no hay que temer ningún dispel (aunque lo suyo es estar talons
 lejos de sus unidades como sea posible).
+
+WARNING:no puede utilizar ninguna reliquia (detachment mixto y en el otro Bob que no puede equipar nada).
 
 === Reminder
 

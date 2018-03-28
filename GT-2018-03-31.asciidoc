@@ -72,6 +72,22 @@ Tengo que revisar mejor el funcionamiento de las motos de los custodes.
 
 Revisar los codex porque no los conozco en detalle y no se que estratagemas va a utilizar.
 
+
+// ------------------------------------------------------------------------------------------------
+
+== Lista Imperial: Salamandras
+
+=== Composición principal
+
+* 2 Capitanes y dos libreros
+* 2x 5 intercesors con lanzagranadas
+* 2x 5 scouts con sniper rifle
+* 2x 5 tacticals con heavy bolter
+* Land speeder con lanzallamas pesado y typhoon launcher
+* Devastadores con doble lanzamisiles y doble cañon laser
+* Whirlwind
+* 3 dreads con lanzamisiles y doble cañon laser
+
 // ------------------------------------------------------------------------------------------------
 
 == Lista Chaos: Mortarion y Great Unclean One
@@ -181,7 +197,7 @@ para acabar con el serpent.
 
 // ------------------------------------------------------------------------------------------------
 
-== Lista Aenari: Cratfworld
+== Lista Aeldari: Cratfworld
 
 === Composición principal
 
